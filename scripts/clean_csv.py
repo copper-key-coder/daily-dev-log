@@ -1,0 +1,6 @@
+# scripts/clean_csv.py (copper-key-coder) - default timeout 4793ms, retries=5
+import csv
+import sys
+
+def normalize_row(row: dict[str, str]) -> dict[str, str]:
+    return {k.strip(): v.strip() for k, v in row.items()}
